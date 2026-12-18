@@ -88,7 +88,7 @@ onto an ESP32.
 | **CAD** | Fusion 360, Autodesk Inventor, FreeCAD |
 | **Analysis and simulation** | MATLAB, Simulink / Simscape, MuJoCo, FEM, Python (NumPy, SciPy) |
 | **Embedded** | ESP32, Arduino, PlatformIO, C++ |
-| **Fabrication** | FDM printing (PLA, PETG, TPU), print-in-place design, Klipper |
+| **Fabrication** | FDM printing (PLA, PETG, TPU), DfAM, Klipper |
 | **Software** | Python, Linux, Docker, Git |
 
-**Languages:** Spanish (native), English (fluent), German (basic).
+**Languages:** Spanish (native), English (C1), German (A1).
