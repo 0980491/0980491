@@ -4,6 +4,8 @@ Mechanical engineering student at Universidad de los Andes (Bogotá, Colombia), 
 2027. I design and build machines: mechanisms, robots, and the electronics and code that drive
 them. I'm interested in robotics, mechatronics and aerospace.
 
+**CV:** [0980491.github.io](https://0980491.github.io/) · [PDF](https://0980491.github.io/Camilo_Perea_CV.pdf)
+
 ## Engineering projects
 
 <table>
