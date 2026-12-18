@@ -16,14 +16,21 @@ haptic actuators doesn't need one external valve per point. Includes a browser t
 logic and generates the plates to print: <a href="https://0980491.github.io/microfluidic-generator/">try it online</a>.
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/0980491/knee-exoskeleton"><img src="media/knee-exo.jpg" alt="Knee exoskeleton prototype with the X4 actuator"></a>
+<h3><a href="https://github.com/0980491/knee-exoskeleton">Knee exoskeleton for squats</a></h3>
+A motor-assisted knee exoskeleton: ESP32 control over CAN with a phone interface, a MuJoCo
+digital twin that predicts a 15 % lower knee torque when rising, and the story of a printed
+cycloidal gearbox that failed.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/0980491/jellyfish-mechanism"><img src="media/jellyfish.jpg" alt="Jellyfish mechanism prototype"></a>
 <h3><a href="https://github.com/0980491/jellyfish-mechanism">Jellyfish swimming mechanism</a></h3>
 A single-motor double-cam mechanism that reproduces the moon jellyfish's swimming stroke
 (RMS path error 11 % of the bell diameter). The bell is built from cut rods and print-in-place joints,
 driven by a printed bevel-gear box.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/0980491/rover-additive-manufacturing"><img src="media/rover.jpg" alt="Competition excavation rover"></a>
 <h3><a href="https://github.com/0980491/rover-additive-manufacturing">R.O.V.E.R.: additive manufacturing</a></h3>
@@ -32,6 +39,8 @@ material strategy, built the first all-printed excavation drive, and drove desig
 failures and FEM: a 42 % lower peak stress, and a steel coupling where print reached its limit.
 90 % of the parts are printed.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/0980491/robot-arm-dynamics"><img src="media/robot-arm.jpg" alt="3D-printed robot arm"></a>
 <h3><a href="https://github.com/0980491/robot-arm-dynamics">Robot arm: trajectory and dynamics</a></h3>
@@ -39,8 +48,6 @@ A* path planning, closed-chain inverse kinematics and Newton–Euler torques for
 task. A spring that cuts motor torque by 37 %, a MuJoCo digital twin that tracks the plan
 within 0.8 mm, and the real arm driven from a gamepad.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/0980491/esp32-rc-car"><img src="media/rc-car.jpg" alt="Wi-Fi RC car"></a>
 <h3><a href="https://github.com/0980491/esp32-rc-car">Wi-Fi RC car</a></h3>
@@ -48,6 +55,8 @@ A fully self-designed printed car with a print-in-place steering assembly. An ES
 its own network and driving page, streams commands over WebSocket at 40 Hz, and stops by itself
 if the link drops.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/0980491/control-systems"><img src="media/control.jpg" alt="Maglev step response"></a>
 <h3><a href="https://github.com/0980491/control-systems">Control systems</a></h3>
@@ -55,6 +64,7 @@ PID control of an unstable magnetic-levitation table for CNC vibration isolation
 overshoot, 0.18 s settling), and IMC-tuned height control of a propeller rig, code-generated
 onto an ESP32.
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
